@@ -1,0 +1,48 @@
+G1K PERSONAL USE LICENSE
+Version 1.0 - 2026
+
+Copyright (c) 2026 the author of G1K. All rights reserved.
+
+"G1K" means the G1K widget for EdgeTX radios: its Lua code, images, voice files,
+user manual and all other files distributed with it.
+
+1. Permitted use
+   You may, free of charge:
+   a) install and use G1K on radios that you own or use, for personal,
+      non-commercial purposes;
+   b) make copies for your own backup;
+   c) share the complete, unmodified G1K package with other people, free of
+      charge, keeping this license and all notices in it.
+   d) change the settings or the code for your own personal use.
+
+2. Restrictions
+   Without prior written permission from the author, you may not:
+   a) sell, rent or license G1K, or charge any fee for it or for access to it;
+   b) use G1K, in whole or in part, in a commercial product, service or
+      business activity, including bundling it with radios, aircraft or kits;
+   c) distribute modified versions of G1K, or parts of it, including the
+      voice files and images on their own;
+   d) remove or change this license, the copyright notice or the credits.
+
+3. No warranty
+   G1K is provided "AS IS", without warranty of any kind, express or implied,
+   including fitness for a particular purpose. G1K is a pilot aid, not a
+   certified flight instrument. You are solely responsible for the safe
+   operation of your aircraft and for complying with the laws and regulations
+   that apply to you.
+
+4. Limitation of liability
+   To the maximum extent permitted by law, the author is not liable for any
+   damage, loss or injury of any kind arising from the use of, or the
+   inability to use, G1K.
+
+5. Trademarks
+   Garmin, G1000, ArduPilot, ArduPlane, ExpressLRS, EdgeTX, RadioMaster and
+   Yaapu are names of their respective owners. G1K is an independent project
+   and is not affiliated with or endorsed by any of them.
+
+6. Termination
+   This license ends automatically if you do not comply with it. You must
+   then stop using G1K and delete all copies.
+
+For any use not covered by this license, contact the author.
